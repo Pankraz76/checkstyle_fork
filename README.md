@@ -92,6 +92,8 @@ Thanks for your interest in contributing to CheckStyle! Please see the
 project. This includes creating issues, submitting pull requests, and setting up your development
 environment.
 
+For an overview of how Checkstyle works internally, see [ARCHITECTURE.md](ARCHITECTURE.md).
+
 [contributing-guidelines]:
 https://github.com/checkstyle/checkstyle/blob/master/.github/CONTRIBUTING.md
 
