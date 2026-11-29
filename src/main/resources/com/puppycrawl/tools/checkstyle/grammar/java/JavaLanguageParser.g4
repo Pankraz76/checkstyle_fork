@@ -162,6 +162,7 @@ modifier
     | LITERAL_VOLATILE
     | LITERAL_NON_SEALED
     | LITERAL_SEALED
+    | LITERAL_VALUE
     ;
 
 variableModifier
@@ -964,4 +965,5 @@ id:  LITERAL_UNDERSCORE
     | LITERAL_USES
     | LITERAL_PROVIDES
     | LITERAL_WITH
+    | LITERAL_VALUE
     ;

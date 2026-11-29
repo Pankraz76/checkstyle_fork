@@ -124,7 +124,9 @@ tokens {
     LITERAL_OPEN, LITERAL_REQUIRES, LITERAL_TRANSITIVE, LITERAL_EXPORTS,
     LITERAL_OPENS, LITERAL_TO, LITERAL_USES, LITERAL_PROVIDES, LITERAL_WITH,
     MODULE_DEF, DIRECTIVE_BLOCK, REQUIRES, EXPORTS, OPENS, USES, PROVIDES,
-    TO, WITH
+    TO, WITH,
+
+    LITERAL_VALUE
 }
 
 @header {
@@ -231,6 +233,7 @@ LITERAL_TO:              'to';
 LITERAL_USES:            'uses';
 LITERAL_PROVIDES:        'provides';
 LITERAL_WITH:            'with';
+LITERAL_VALUE:           'value';
 
 // Literals
 DECIMAL_LITERAL_LONG:    ('0' | [1-9] (Digits? | '_'+ Digits)) [lL];

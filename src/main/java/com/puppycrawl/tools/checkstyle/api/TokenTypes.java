@@ -6944,6 +6944,36 @@ public final class TokenTypes {
      */
     public static final int WITH = JavaLanguageLexer.WITH;
 
+    /**
+     * The {@code value} contextual keyword. This element appears as a modifier of a value class or
+     * value record declaration (JEP 401, preview feature).
+     *
+     * <p>For example:</p>
+     * {@snippet :
+     * public value class Point { }
+     * }
+     *
+     * <p>parses as:</p>
+     * {@snippet :
+     * CLASS_DEF -> CLASS_DEF
+     * |--MODIFIERS -> MODIFIERS
+     * |   |--LITERAL_PUBLIC -> public
+     * |   `--LITERAL_VALUE -> value
+     * |--LITERAL_CLASS -> class
+     * |--IDENT -> Point
+     * `--OBJBLOCK -> OBJBLOCK
+     *     |--LCURLY -> {
+     *     `--RCURLY -> }
+     * }
+     *
+     * @see <a href="https://openjdk.org/jeps/401">
+     *     JEP 401: Value Classes and Objects (Preview)</a>
+     * @see #MODIFIERS
+     *
+     * @since 14.6.0
+     */
+    public static final int LITERAL_VALUE = JavaLanguageLexer.LITERAL_VALUE;
+
     /** Prevent instantiation. */
     private TokenTypes() {
     }
